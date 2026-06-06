@@ -1,0 +1,330 @@
+:root {
+    --page-bg: #f4f1ec;
+    --surface: #fffdf8;
+    --surface-strong: #f8efe3;
+    --text: #231f20;
+    --muted: #706861;
+    --accent: #8b4d2f;
+    --accent-dark: #56301f;
+    --line: rgba(35, 31, 32, 0.12);
+    --soft-shadow: 0 18px 45px rgba(35, 31, 32, 0.10);
+}
+
+html {
+    background-color: var(--page-bg);
+}
+
+body {
+    background:
+        radial-gradient(circle at top left, rgba(139, 77, 47, 0.16), transparent 34rem),
+        linear-gradient(180deg, #f7f2eb 0%, var(--page-bg) 45%, #eee7dc 100%);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.main {
+    background: transparent;
+}
+
+.logo {
+    max-width: 175px;
+}
+
+.profile {
+    max-width: 45px;
+}
+
+.navbar.bg-dark,
+footer.bg-dark,
+.bg-dark {
+    background: linear-gradient(135deg, #2b211c, #4d2c21) !important;
+}
+
+.navbar {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 10px 30px rgba(35, 31, 32, 0.16);
+}
+
+.navbar-brand span {
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.navbar .nav-link {
+    border-radius: 999px;
+    margin: 0 0.15rem;
+    padding-left: 0.95rem !important;
+    padding-right: 0.95rem !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+footer {
+    box-shadow: 0 -10px 30px rgba(35, 31, 32, 0.08);
+}
+
+.container.py-5,
+.container.mt-5 {
+    position: relative;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.title {
+    color: var(--text);
+    letter-spacing: -0.03em;
+}
+
+.text-white h1,
+.text-white h2,
+.text-white h3,
+.text-white h4,
+.text-white h5,
+.text-white .title,
+.title-area h1,
+.title-area h2,
+.title-area p {
+    color: #ffffff;
+}
+
+.text-muted {
+    color: var(--muted) !important;
+}
+
+.btn {
+    border-radius: 999px;
+    font-weight: 600;
+    padding-left: 1.15rem;
+    padding-right: 1.15rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-dark {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+    box-shadow: 0 10px 20px rgba(139, 77, 47, 0.22);
+}
+
+.btn-dark:hover,
+.btn-dark:focus {
+    background-color: var(--accent-dark) !important;
+    border-color: var(--accent-dark) !important;
+}
+
+.btn-outline-dark {
+    color: var(--accent-dark) !important;
+    border-color: var(--accent) !important;
+}
+
+.btn-outline-dark:hover,
+.btn-outline-dark:focus {
+    color: #ffffff !important;
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+}
+
+.btn-outline-light {
+    border-color: rgba(255, 255, 255, 0.65);
+}
+
+.form-control,
+.form-select {
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background-color: #fffaf3;
+    color: var(--text);
+    box-shadow: none !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.22rem rgba(139, 77, 47, 0.16) !important;
+}
+
+.form-floating > label,
+.form-label,
+label {
+    color: var(--muted);
+}
+
+.card,
+form.bg-white,
+.card.shadow-sm,
+.courses-list .row,
+form.card {
+    background-color: rgba(255, 253, 248, 0.94) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: 1.35rem !important;
+    box-shadow: var(--soft-shadow) !important;
+}
+
+.card-body {
+    padding: 1.35rem;
+}
+
+.card {
+    overflow: hidden;
+}
+
+.card-title,
+.courses-list h4 {
+    font-weight: 800;
+}
+
+.background-preview {
+    border: 2px dashed rgba(139, 77, 47, 0.45);
+    flex-grow: 1;
+    background-color: var(--surface-strong);
+}
+
+.title-area {
+    background-color: #2b211c;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-size: 1.5rem;
+    min-height: calc(70vh);
+}
+
+.title-area .btn-outline-light {
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(4px);
+}
+
+.courses-list .row {
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.courses-list .row:hover {
+    cursor: pointer;
+    border-color: rgba(139, 77, 47, 0.5) !important;
+    box-shadow: 0 22px 55px rgba(35, 31, 32, 0.14) !important;
+    transform: translateY(-3px);
+}
+
+.course-logo {
+    min-width: 170px;
+    width: 100%;
+    height: 170px;
+    border-radius: 1.1rem;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
+.course-logo-placeholder,
+.title-area-placeholder {
+    background:
+        linear-gradient(135deg, rgba(43, 33, 28, 0.92), rgba(139, 77, 47, 0.88)),
+        radial-gradient(circle at top right, #e5b36d, transparent 30rem);
+}
+
+.rating,
+.rating span:first-child,
+.fw-bold {
+    color: var(--accent-dark);
+}
+
+.alert {
+    border: 0;
+    border-radius: 1rem;
+    box-shadow: 0 12px 30px rgba(35, 31, 32, 0.08);
+}
+
+.alert a {
+    font-weight: 700;
+    color: var(--accent-dark);
+}
+
+.alerts-area .alert {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.pagination .page-link {
+    color: var(--accent-dark);
+    border: 1px solid var(--line);
+    border-radius: 999px !important;
+    margin: 0 0.15rem;
+    background-color: var(--surface);
+}
+
+.pagination .active .page-link {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+}
+
+.dropdown-menu {
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    box-shadow: var(--soft-shadow);
+    background-color: var(--surface);
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: var(--surface-strong);
+}
+
+.h-100.text-center.d-flex.p-3.bg-light,
+.d-flex.h-100.bg-light.py-5 {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(139, 77, 47, 0.18), transparent 28rem),
+        linear-gradient(135deg, #f7f2eb, #eee3d6) !important;
+}
+
+.h-100.text-center.d-flex.p-3.bg-light .title {
+    font-size: clamp(2.3rem, 5vw, 4.6rem);
+    font-weight: 900;
+}
+
+.description {
+    color: var(--muted);
+    font-size: 1.08rem;
+    line-height: 1.75;
+}
+
+.my-5.p-3.bg-dark.rounded {
+    border-radius: 1.35rem !important;
+    padding: 1.35rem !important;
+    box-shadow: var(--soft-shadow);
+}
+
+form.container-fluid.m-auto.bg-white {
+    max-width: 31rem !important;
+}
+
+.round,
+.rounded {
+    border-radius: 1.2rem !important;
+}
+
+@media (max-width: 768px) {
+    .description.w-75 {
+        width: 100% !important;
+    }
+
+    .title-area {
+        min-height: 58vh;
+    }
+
+    .course-logo {
+        max-width: 220px;
+    }
+}

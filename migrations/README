@@ -1,0 +1,8 @@
+Single-database configuration for Flask.
+
+flask db migrate -m "..."
+flask db upgrade
+
+flask db current # посмотреть текущую версию
+flask db history # посмотреть историю
+flask db downgrade # откатить
